@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheger Café Ethiopa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .heading {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f8f1e3] text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-mug-hot text-3xl text-amber-800"></i>
+                <h1 class="text-3xl font-bold heading">Sheger Café</h1>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#home" class="hover:text-amber-800 transition">Home</a>
+                <a href="#about" class="hover:text-amber-800 transition">About</a>
+                <a href="#menu" class="hover:text-amber-800 transition">Menu</a>
+                <a href="#gallery" class="hover:text-amber-800 transition">Gallery</a>
+                <a href="#contact" class="hover:text-amber-800 transition">Contact</a>
+            </div>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4">
+            <a href="#home" class="block py-3" onclick="toggleMobileMenu()">Home</a>
+            <a href="#about" class="block py-3" onclick="toggleMobileMenu()">About</a>
+            <a href="#menu" class="block py-3" onclick="toggleMobileMenu()">Menu</a>
+            <a href="#gallery" class="block py-3" onclick="toggleMobileMenu()">Gallery</a>
+            <a href="#contact" class="block py-3" onclick="toggleMobileMenu()">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home"
+        class="min-h-screen bg-[linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url('https://picsum.photos/id/1015/2000/1200')] bg-cover bg-center flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-white text-center">
+            <p class="text-amber-300 text-lg tracking-widest">BOLE • ADDIS ABABA</p>
+            <h1 class="text-6xl md:text-7xl font-bold heading mt-4 leading-none">Sheger Café</h1>
+            <p class="text-2xl mt-6 max-w-md mx-auto">Where Ethiopian tradition meets modern comfort</p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#menu" class="bg-amber-800 hover:bg-amber-900 px-8 py-4 rounded-full font-semibold">View
+                    Menu</a>
+                <a href="#contact"
+                    class="border-2 border-white hover:bg-white hover:text-black px-8 py-4 rounded-full font-semibold">Book
+                    a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold heading">Our Story</h2>
+                <p class="mt-6 text-lg leading-relaxed">
+                    Sheger Café is more than just a café — it's a celebration of Ethiopian hospitality.
+                    Located in the heart of Bole, we serve the finest traditional Ethiopian coffee,
+                    delicious local dishes, and a warm, welcoming atmosphere for everyone.
+                </p>
+                <div class="mt-8 grid grid-cols-3 gap-6 text-center">
+                    <div><span class="block text-3xl font-bold text-amber-800">2018</span><span
+                            class="text-sm">Established</span></div>
+                    <div><span class="block text-3xl font-bold text-amber-800">5000+</span><span class="text-sm">Happy
+                            Customers</span></div>
+                    <div><span class="block text-3xl font-bold text-amber-800">12</span><span class="text-sm">Signature
+                            Coffees</span></div>
+                </div>
+            </div>
+            <img src="https://picsum.photos/id/866/800/600" alt="Sheger Café interior" class="rounded-3xl shadow-xl">
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold heading text-center">Our Menu</h2>
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-[#f8f1e3] p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center gap-2"><i class="fa-solid fa-mug-hot"></i>
+                        Signature Drinks</h3>
+                    <ul class="space-y-6">
+                        <li class="flex justify-between"><span>Traditional Buna (Coffee Ceremony)</span><span
+                                class="font-medium">ETB 85</span></li>
+                        <li class="flex justify-between"><span>Macchiato Sheger</span><span class="font-medium">ETB
+                                65</span></li>
+                        <li class="flex justify-between"><span>Spiced Chai Latte</span><span class="font-medium">ETB
+                                70</span></li>
+                    </ul>
+                </div>
+                <div class="bg-[#f8f1e3] p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center gap-2"><i class="fa-solid fa-utensils"></i>
+                        Light Meals</h3>
+                    <ul class="space-y-6">
+                        <li class="flex justify-between"><span>Avocado Toast with Injera Chips</span><span
+                                class="font-medium">ETB 120</span></li>
+                        <li class="flex justify-between"><span>Chicken Tibs Wrap</span><span class="font-medium">ETB
+                                160</span></li>
+                        <li class="flex justify-between"><span>Vegetarian Sambusa Platter</span><span
+                                class="font-medium">ETB 95</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold heading text-center mb-12">Moments at Sheger</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://picsum.photos/id/1015/600/600" class="rounded-3xl shadow-md hover:scale-105 transition">
+            <img src="https://picsum.photos/id/866/600/600" class="rounded-3xl shadow-md hover:scale-105 transition">
+            <img src="https://picsum.photos/id/1005/600/600" class="rounded-3xl shadow-md hover:scale-105 transition">
+            <img src="https://picsum.photos/id/133/600/600" class="rounded-3xl shadow-md hover:scale-105 transition">
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="bg-amber-800 text-white py-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold heading">What Our Guests Say</h2>
+            <div class="mt-12 italic text-lg">"The best coffee experience in Addis Ababa. The ambiance feels like home!"
+            </div>
+            <p class="mt-4">— Selam A., Bole</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-bold heading text-center">Visit Us or Get in Touch</h2>
+        <div class="grid md:grid-cols-2 gap-12 mt-12">
+            <div>
+                <p class="text-lg">📍 Bole, Kirkos Sub-city, Addis Ababa</p>
+                <p class="text-lg mt-2">📞 +251 911 234 567</p>
+                <p class="text-lg mt-2">🕒 Open Daily 7:00 AM – 10:00 PM</p>
+
+                <form id="contact-form" class="mt-10 space-y-6">
+                    <input type="text" id="name" placeholder="Your Name" class="w-full px-6 py-4 rounded-2xl border">
+                    <input type="email" id="email" placeholder="Your Email" class="w-full px-6 py-4 rounded-2xl border">
+                    <textarea id="message" rows="4" placeholder="Message or Table Booking Request"
+                        class="w-full px-6 py-4 rounded-2xl border"></textarea>
+                    <button type="submit"
+                        class="w-full bg-amber-800 text-white py-5 rounded-2xl font-semibold hover:bg-amber-900">Send
+                        Message</button>
+                </form>
+            </div>
+            <div class="bg-gray-100 rounded-3xl p-8 text-sm">
+                <p class="font-medium mb-4">Ready to grow your business with a website like this?</p>
+                <p class="text-gray-600">This website was built as part of my 3rd internship project. I can create the
+                    exact same professional website for your business at a very affordable price.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <p>© 2026 Sheger Café • Built as Internship Project by Letii</p>
+        <p class="text-xs text-gray-400 mt-2">Live Demo • Professional Website for Local Business</p>
+    </footer>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
